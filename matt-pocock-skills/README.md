@@ -27,8 +27,7 @@ The polished, advertised skill sets from upstream:
 
 - **Engineering** (`skills/engineering/`): `ask-matt`, `code-review`,
   `codebase-design`, `diagnosing-bugs`, `domain-modeling`, `grill-with-docs`,
-  `implement`, `improve-codebase-architecture`, `prototype`, `research`,
-  `resolving-merge-conflicts`, `setup-matt-pocock-skills`, `tdd`, `to-spec`,
+  `implement`, `implement-spec`, `improve-codebase-architecture`, `pr`, `prototype`, `research`, `retro`, `setup-matt-pocock-skills`, `tdd`, `to-spec`,
   `to-tickets`, `triage`, `wayfinder`, `wizard`
 - **Productivity** (`skills/productivity/`): `grill-me`, `grilling`, `handoff`,
   `teach`, `to-questionnaire`, `wait-what`, `writing-for-agents`

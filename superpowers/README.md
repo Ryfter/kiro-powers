@@ -24,7 +24,7 @@ preserved.
 **All skills** from upstream `skills/` (they are polished and already laid out
 one level below `skills/`, so they map directly with no restructuring):
 
-`brainstorming`, `dispatching-parallel-agents`, `executing-plans`,
+`brainstorming`, `diagnosing-superpowers`, `dispatching-parallel-agents`, `executing-plans`,
 `finishing-a-development-branch`, `receiving-code-review`,
 `requesting-code-review`, `subagent-driven-development`, `systematic-debugging`,
 `test-driven-development`, `using-git-worktrees`, `using-superpowers`,
