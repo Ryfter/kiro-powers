@@ -1,5 +1,5 @@
 source: https://github.com/mattpocock/skills.git
-commit: 8497ce434abe59d36dc159ef47d46b4f84912c4f
-synced: 2026-12-12T21:30:58Z
+commit: 558baad362af1352fb24c7998d758ba15ed8d581
+synced: 2026-12-28T19:53:15Z
 scope: skills/engineering + skills/productivity (flattened)
 excluded: skills/in-progress, skills/misc
